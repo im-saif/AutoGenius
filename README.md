@@ -23,8 +23,7 @@ Forget practice — let the bot show off its perfect memory, lightning-fast clic
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/your-username/AutoGenius.git
-cd AutoGenius
+git clone https://github.com/im-saif/AutoGenius.git
 ```
 ### 2. Install Dependencies
 ```bash
